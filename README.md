@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **28** digests · **108** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **29** digests · **114** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:46 | 6 | [2026-12-09_1146.md](2026-12-09_1146.md) | Разработчики ИИ всё чаще запрещают другим сравнивать свои модели с конкурентами — и это у… |
 | 11:28 | 6 | [2026-12-09_1128.md](2026-12-09_1128.md) | BHASHINI Partners With LIC to Bring Indic Language AI to Insurance |
 | 11:02 | 12 | [2026-12-09_1102.md](2026-12-09_1102.md) | TCS Selected to Build BIS' AI-Powered Digital Portal |
 | 10:34 | 5 | [2026-12-09_1034.md](2026-12-09_1034.md) | „Der Mensch ist das schwächste Glied in der Kette”: Wie wir auf Phishing hereinfallen – u… |
