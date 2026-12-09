@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **168** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **173** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:21 | 5 | [2026-12-09_1421.md](2026-12-09_1421.md) | Claude finds a possible dwarf planet in public NASA telescope data |
 | 14:05 | 11 | [2026-12-09_1405.md](2026-12-09_1405.md) | Электростанция Илона Маска коптит так, что это видно даже из космоса: выбросы 69 газовых… |
 | 13:47 | 13 | [2026-12-09_1347.md](2026-12-09_1347.md) | L'agent de Meta arrive sur les sites marchands français sans toujours se signaler |
 | 13:17 | 8 | [2026-12-09_1317.md](2026-12-09_1317.md) | KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche… |
