@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **216** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **225** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:23 | 9 | [2026-12-09_1623.md](2026-12-09_1623.md) | Европа сообщила о планах перенаправить €260 млн на собственный пилотируемый комический ко… |
 | 15:57 | 8 | [2026-12-09_1557.md](2026-12-09_1557.md) | Google Expands Gemini Agent Globally Ahead of OpenAI Model Preview |
 | 15:34 | 12 | [2026-12-09_1534.md](2026-12-09_1534.md) | Mass Murderer’s Chilling ChatGPT Logs Revealed After OpenAI Fought to Keep Them Hidden |
 | 15:15 | 13 | [2026-12-09_1515.md](2026-12-09_1515.md) | Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données |
