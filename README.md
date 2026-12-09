@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **288** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **297** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:46 | 9 | [2026-12-09_1846.md](2026-12-09_1846.md) | Fujitsu Develops Physical AI Platform to Coordinate Multiple Robots |
 | 18:30 | 13 | [2026-12-09_1830.md](2026-12-09_1830.md) | Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollege… |
 | 18:09 | 9 | [2026-12-09_1809.md](2026-12-09_1809.md) | Onlinebanking: Kann eine KI jetzt mein Konto plündern? |
 | 17:54 | 4 | [2026-12-09_1754.md](2026-12-09_1754.md) | President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape… |
