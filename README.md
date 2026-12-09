@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **22** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:54 | 2 | [2026-12-09_0154.md](2026-12-09_0154.md) | Foil Combines AI-Agent Detection With an Early-Access Browser |
 | 01:08 | 9 | [2026-12-09_0108.md](2026-12-09_0108.md) | Elon Musk’s Tesla-SpaceX mega-merger was never going to add up |
 | 00:50 | 4 | [2026-12-09_0050.md](2026-12-09_0050.md) | Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les co… |
 | 00:30 | 2 | [2026-12-09_0030.md](2026-12-09_0030.md) | AI warning from doctors as families blame ChatGPT for sons' deaths |
