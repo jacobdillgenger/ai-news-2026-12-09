@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **196** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **208** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:34 | 12 | [2026-12-09_1534.md](2026-12-09_1534.md) | Mass Murderer’s Chilling ChatGPT Logs Revealed After OpenAI Fought to Keep Them Hidden |
 | 15:15 | 13 | [2026-12-09_1515.md](2026-12-09_1515.md) | Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données |
 | 14:51 | 10 | [2026-12-09_1451.md](2026-12-09_1451.md) | AI saves time for a sliver of the workforce, survey shows |
 | 14:21 | 5 | [2026-12-09_1421.md](2026-12-09_1421.md) | Claude finds a possible dwarf planet in public NASA telescope data |
