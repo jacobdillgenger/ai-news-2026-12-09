@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **60** digests · **396** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **61** digests · **402** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:31 | 6 | [2026-12-09_2331.md](2026-12-09_2331.md) | Former product chief at X launches trust infrastructure startup called Foil |
 | 23:12 | 5 | [2026-12-09_2312.md](2026-12-09_2312.md) | Двигатель массой 2 кг выдает тягу в одну тонну: китайцы анонсировали чудо-ракету и собира… |
 | 22:46 | 4 | [2026-12-09_2246.md](2026-12-09_2246.md) | Neural network connections can fall into patterns on their own during training |
 | 22:21 | 13 | [2026-12-09_2221.md](2026-12-09_2221.md) | Exa raises $500M more to help AI applications search the web |
