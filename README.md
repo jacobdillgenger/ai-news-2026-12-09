@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **58** digests · **387** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **59** digests · **391** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:46 | 4 | [2026-12-09_2246.md](2026-12-09_2246.md) | Neural network connections can fall into patterns on their own during training |
 | 22:21 | 13 | [2026-12-09_2221.md](2026-12-09_2221.md) | Exa raises $500M more to help AI applications search the web |
 | 21:51 | 6 | [2026-12-09_2151.md](2026-12-09_2151.md) | OpenAI Begins Rolling Out Violence-Risk Interventions in ChatGPT |
 | 21:22 | 13 | [2026-12-09_2122.md](2026-12-09_2122.md) | Q&A: How are fears that AI could weaken encryption affecting the cryptocurrency industry? |
