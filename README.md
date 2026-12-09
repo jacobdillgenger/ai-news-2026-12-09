@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **38** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **42** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:13 | 4 | [2026-12-09_0613.md](2026-12-09_0613.md) | 100 дюймов, 4К и частота 300 Гц. Представлены телевизоры Xiaomi Redmi Smart TV 2027 |
 | 05:50 | 1 | [2026-12-09_0550.md](2026-12-09_0550.md) | Можно сразу заблокировать: WhatsApp остановит переписку с подозрительными отправителями |
 | 05:28 | 2 | [2026-12-09_0528.md](2026-12-09_0528.md) | Массовый сбой у «Билайна»: домашний интернет заработал, но проблемы ещё остались |
 | 05:12 | 2 | [2026-12-09_0512.md](2026-12-09_0512.md) | Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3 |
