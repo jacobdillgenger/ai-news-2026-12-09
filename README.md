@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **33** digests · **144** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **34** digests · **157** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:47 | 13 | [2026-12-09_1347.md](2026-12-09_1347.md) | L'agent de Meta arrive sur les sites marchands français sans toujours se signaler |
 | 13:17 | 8 | [2026-12-09_1317.md](2026-12-09_1317.md) | KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche… |
 | 12:55 | 12 | [2026-12-09_1255.md](2026-12-09_1255.md) | Tech Mahindra and HPE Plan Industry-Specific Agentic AI Systems |
 | 12:29 | 9 | [2026-12-09_1229.md](2026-12-09_1229.md) | Bitkom-Umfrage: Smartphonenutzung bei 6- bis 9-Jährigen stark rückläufig |
