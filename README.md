@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **183** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **196** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:15 | 13 | [2026-12-09_1515.md](2026-12-09_1515.md) | Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données |
 | 14:51 | 10 | [2026-12-09_1451.md](2026-12-09_1451.md) | AI saves time for a sliver of the workforce, survey shows |
 | 14:21 | 5 | [2026-12-09_1421.md](2026-12-09_1421.md) | Claude finds a possible dwarf planet in public NASA telescope data |
 | 14:05 | 11 | [2026-12-09_1405.md](2026-12-09_1405.md) | Электростанция Илона Маска коптит так, что это видно даже из космоса: выбросы 69 газовых… |
