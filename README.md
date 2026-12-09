@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **30** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **32** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:16 | 2 | [2026-12-09_0416.md](2026-12-09_0416.md) | OpenAI Plans Binary Scanning Service to Find and Fix Device Flaws |
 | 04:00 | 2 | [2026-12-09_0400.md](2026-12-09_0400.md) | TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics |
 | 03:32 | 1 | [2026-12-09_0332.md](2026-12-09_0332.md) | Researchers tackle three challenges facing artificial intelligence |
 | 03:11 | 2 | [2026-12-09_0311.md](2026-12-09_0311.md) | DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme |
