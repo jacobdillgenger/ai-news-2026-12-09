@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **17** digests · **50** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **18** digests · **56** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:06 | 6 | [2026-12-09_0706.md](2026-12-09_0706.md) | One job for every £13m: analysis raises questions over local benefits of datacentre inves… |
 | 06:49 | 2 | [2026-12-09_0649.md](2026-12-09_0649.md) | Samsung's Biggest Acquisition is a $14.5 Bn Bet on AI Data Centre Cooling |
 | 06:33 | 6 | [2026-12-09_0633.md](2026-12-09_0633.md) | Поездки на такси для любителей сэкономить: «Яндекс Go» запустил совместные поездки еще в… |
 | 06:13 | 4 | [2026-12-09_0613.md](2026-12-09_0613.md) | 100 дюймов, 4К и частота 300 Гц. Представлены телевизоры Xiaomi Redmi Smart TV 2027 |
