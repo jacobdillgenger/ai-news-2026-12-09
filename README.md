@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **90** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **102** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:02 | 12 | [2026-12-09_1102.md](2026-12-09_1102.md) | TCS Selected to Build BIS' AI-Powered Digital Portal |
 | 10:34 | 5 | [2026-12-09_1034.md](2026-12-09_1034.md) | „Der Mensch ist das schwächste Glied in der Kette”: Wie wir auf Phishing hereinfallen – u… |
 | 10:08 | 8 | [2026-12-09_1008.md](2026-12-09_1008.md) | Сбой у «Билайна» не закончился: абоненты всё ещё сталкиваются с проблемами |
 | 09:40 | 5 | [2026-12-09_0940.md](2026-12-09_0940.md) | Microsoft Chief Raises Alarm Over AI Agents Communicating in 'Neuralese' |
