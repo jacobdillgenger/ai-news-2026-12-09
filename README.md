@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **56** digests · **368** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **57** digests · **374** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:51 | 6 | [2026-12-09_2151.md](2026-12-09_2151.md) | OpenAI Begins Rolling Out Violence-Risk Interventions in ChatGPT |
 | 21:22 | 13 | [2026-12-09_2122.md](2026-12-09_2122.md) | Q&A: How are fears that AI could weaken encryption affecting the cryptocurrency industry? |
 | 21:02 | 5 | [2026-12-09_2102.md](2026-12-09_2102.md) | Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi |
 | 20:42 | 7 | [2026-12-09_2042.md](2026-12-09_2042.md) | Kodak возобновила производство микропленки — технология прошлого века защитит архивы от к… |
