@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **52** digests · **334** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **53** digests · **343** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:25 | 9 | [2026-12-09_2025.md](2026-12-09_2025.md) | MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible |
 | 20:07 | 13 | [2026-12-09_2007.md](2026-12-09_2007.md) | Google подсчитала, сколько квантовых компьютеров потребуется для взлома биткоина — крипто… |
 | 19:39 | 5 | [2026-12-09_1939.md](2026-12-09_1939.md) | Meta Brings Muse Personal AI Agent to Messenger and Facebook |
 | 19:20 | 6 | [2026-12-09_1920.md](2026-12-09_1920.md) | Matthew Prince’s security warning has turned X into crypto vs. Cloudflare |
