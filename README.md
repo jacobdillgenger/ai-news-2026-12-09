@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **59** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **62** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:49 | 3 | [2026-12-09_0749.md](2026-12-09_0749.md) | KI und Verschlüsselung: Anthropic zieht bei Claude die Krypto-Bremse |
 | 07:25 | 3 | [2026-12-09_0725.md](2026-12-09_0725.md) | Скачать фильм за 20 секунд: МТС запустил 10-гигабитный интернет |
 | 07:06 | 6 | [2026-12-09_0706.md](2026-12-09_0706.md) | One job for every £13m: analysis raises questions over local benefits of datacentre inves… |
 | 06:49 | 2 | [2026-12-09_0649.md](2026-12-09_0649.md) | Samsung's Biggest Acquisition is a $14.5 Bn Bet on AI Data Centre Cooling |
