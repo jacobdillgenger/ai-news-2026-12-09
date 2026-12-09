@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **32** digests · **136** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **33** digests · **144** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:17 | 8 | [2026-12-09_1317.md](2026-12-09_1317.md) | KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche… |
 | 12:55 | 12 | [2026-12-09_1255.md](2026-12-09_1255.md) | Tech Mahindra and HPE Plan Industry-Specific Agentic AI Systems |
 | 12:29 | 9 | [2026-12-09_1229.md](2026-12-09_1229.md) | Bitkom-Umfrage: Smartphonenutzung bei 6- bis 9-Jährigen stark rückläufig |
 | 12:04 | 1 | [2026-12-09_1204.md](2026-12-09_1204.md) | Samsung acaba de anunciar la mayor compra de su historia. No es una empresa de chips ni d… |
