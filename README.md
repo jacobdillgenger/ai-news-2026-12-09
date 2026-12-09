@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **37** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **38** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:50 | 1 | [2026-12-09_0550.md](2026-12-09_0550.md) | Можно сразу заблокировать: WhatsApp остановит переписку с подозрительными отправителями |
 | 05:28 | 2 | [2026-12-09_0528.md](2026-12-09_0528.md) | Массовый сбой у «Билайна»: домашний интернет заработал, но проблемы ещё остались |
 | 05:12 | 2 | [2026-12-09_0512.md](2026-12-09_0512.md) | Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3 |
 | 04:53 | 1 | [2026-12-09_0453.md](2026-12-09_0453.md) | Навигация вопреки помехам: Ростех в тысячу раз повысил устойчивость навигационных систем… |
