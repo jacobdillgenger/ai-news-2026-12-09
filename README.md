@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **27** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:11 | 2 | [2026-12-09_0311.md](2026-12-09_0311.md) | DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme |
 | 02:43 | 3 | [2026-12-09_0243.md](2026-12-09_0243.md) | OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au… |
 | 01:54 | 2 | [2026-12-09_0154.md](2026-12-09_0154.md) | Foil Combines AI-Agent Detection With an Early-Access Browser |
 | 01:08 | 9 | [2026-12-09_0108.md](2026-12-09_0108.md) | Elon Musk’s Tesla-SpaceX mega-merger was never going to add up |
