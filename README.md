@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **236** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **251** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:16 | 15 | [2026-12-09_1716.md](2026-12-09_1716.md) | We’re co-designing an AI research assistant for policymakers. |
 | 16:46 | 11 | [2026-12-09_1646.md](2026-12-09_1646.md) | Google-Jahresrückblick 2026: Was Deutschland am meisten gegoogelt hat |
 | 16:23 | 9 | [2026-12-09_1623.md](2026-12-09_1623.md) | Европа сообщила о планах перенаправить €260 млн на собственный пилотируемый комический ко… |
 | 15:57 | 8 | [2026-12-09_1557.md](2026-12-09_1557.md) | Google Expands Gemini Agent Globally Ahead of OpenAI Model Preview |
