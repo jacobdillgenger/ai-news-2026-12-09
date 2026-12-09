@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **48** digests · **297** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **49** digests · **310** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:04 | 13 | [2026-12-09_1904.md](2026-12-09_1904.md) | World Mechanics debuts with $30M to open the black box of physical AI |
 | 18:46 | 9 | [2026-12-09_1846.md](2026-12-09_1846.md) | Fujitsu Develops Physical AI Platform to Coordinate Multiple Robots |
 | 18:30 | 13 | [2026-12-09_1830.md](2026-12-09_1830.md) | Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollege… |
 | 18:09 | 9 | [2026-12-09_1809.md](2026-12-09_1809.md) | Onlinebanking: Kann eine KI jetzt mein Konto plündern? |
