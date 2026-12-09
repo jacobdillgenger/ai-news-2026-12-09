@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **23** digests · **72** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **24** digests · **77** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:40 | 5 | [2026-12-09_0940.md](2026-12-09_0940.md) | Microsoft Chief Raises Alarm Over AI Agents Communicating in 'Neuralese' |
 | 09:17 | 2 | [2026-12-09_0917.md](2026-12-09_0917.md) | Anthropic verbietet Claude-Nutzung zum Knacken von Verschlüsselung – OpenAI und Google fo… |
 | 08:53 | 5 | [2026-12-09_0853.md](2026-12-09_0853.md) | KI und Datenschutz: Apple-Chef weist EU Schuld an fehlender Siri AI zu |
 | 08:24 | 3 | [2026-12-09_0824.md](2026-12-09_0824.md) | США готовят технологическую блокаду Китая: ASML могут запретить ремонтировать станки в По… |
