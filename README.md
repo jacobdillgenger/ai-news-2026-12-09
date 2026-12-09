@@ -1,10 +1,11 @@
 # AI News · 9 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **65** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **70** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:53 | 5 | [2026-12-09_0853.md](2026-12-09_0853.md) | KI und Datenschutz: Apple-Chef weist EU Schuld an fehlender Siri AI zu |
 | 08:24 | 3 | [2026-12-09_0824.md](2026-12-09_0824.md) | США готовят технологическую блокаду Китая: ASML могут запретить ремонтировать станки в По… |
 | 07:49 | 3 | [2026-12-09_0749.md](2026-12-09_0749.md) | KI und Verschlüsselung: Anthropic zieht bei Claude die Krypto-Bremse |
 | 07:25 | 3 | [2026-12-09_0725.md](2026-12-09_0725.md) | Скачать фильм за 20 секунд: МТС запустил 10-гигабитный интернет |
